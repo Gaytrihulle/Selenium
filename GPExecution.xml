@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="DwsTestcase.TC5_Twitter"/>
+      <class name="DwsTestcase.TC1_AddGiftCard"/>
+      <class name="DwsTestcase.TC4_DigitalDownloadsDropDownMenu"/>
+      <class name="DwsTestcase.TC3_DigitalDownloads"/>
+      <class name="DwsTestcase.TC2_FacebookSignup"/>
+      <class name="DwsTestcase.TC6_FacebookTwitter"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
